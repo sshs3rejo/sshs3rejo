@@ -32,12 +32,6 @@ Trabalho em duas frentes: sistemas completos de ponta a ponta e ferramentas que 
 
 Sistemas de ponta a ponta — banco modelado, regras de negócio, interface.
 
-#### <img src="assets/icon-associacao.svg" width="26" height="26" alt=""> [Associação de Artesãos de Caxias](https://github.com/sshs3rejo/Associacao-de-Artesaos-de-Caxias)
-`Projeto Integrador Extensionista · UniFacema` · `Laravel 12` · `PostgreSQL`
-
-Site institucional, painel administrativo e gestão de pedidos para uma associação real de artesãos. **39 migrations, 21 controllers, 19 models e mais de 75 views**.
-* Projeto Integrador Extensionista (UniFacema) — a primeira versão foi uma landing page em HTML puro, depois substituída por este sistema robusto.
-
 #### <img src="assets/icon-organizacao.svg" width="26" height="26" alt=""> [Organização Estudantil](https://github.com/sshs3rejo/Sistema_de_Organizacao_Estudantil)
 `MVP · Certificação Intermediária ADS` · `Next.js` · `React` · `Tailwind CSS`
 
